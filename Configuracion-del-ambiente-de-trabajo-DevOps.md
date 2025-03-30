@@ -49,3 +49,8 @@ Los github actions de integracion continua ejecutan de manera automatica las pru
 [Resultados de las pruebas Front-End](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador1/actions/runs/14158204390)
 
 
+# Peer Review
+
+Configuracion del repositorio para requerir aprobacion de los pull-request y de la compilacion y ejecucion de las pruebas de manera exitosa
+
+[Configuracion](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/settings/rules/4468572)
