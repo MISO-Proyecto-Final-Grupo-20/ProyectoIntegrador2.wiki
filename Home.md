@@ -2,11 +2,24 @@
 
 [Configuracion del ambiente de trabajo DevOps](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/wiki/Configuracion-del-ambiente-de-trabajo-DevOps)
 
-[Evidencias del avance semanal]()
+[Tablero del proyecto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/3)
 
-[Tablero del proyecto]()
+[Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
 
-[Video con evidencias]()
+[Burndown chart sprint 1](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5/insights/4)
+
+## Value chart
+![image](https://github.com/user-attachments/assets/98b5a879-9739-4ae4-8f98-6d39860a3f14)
+
+## Velocity chart
+![image](https://github.com/user-attachments/assets/59755e00-4b38-49df-a26a-42746f8693a8)
+
+
+
+
+
+
+
 
 
 
