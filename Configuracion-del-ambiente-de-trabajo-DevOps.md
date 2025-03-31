@@ -47,7 +47,7 @@ Los github actions de integracion continua ejecutan de manera automatica las pru
 [Resultados de las pruebas Back-End](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/actions/workflows/ci.yml)
 
 
-Resultados de las pruebas Front-End (En construcción)
+[Resultados de las pruebas Front-End](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador1/actions/runs/14158204390)
 
 
 # Peer Review
