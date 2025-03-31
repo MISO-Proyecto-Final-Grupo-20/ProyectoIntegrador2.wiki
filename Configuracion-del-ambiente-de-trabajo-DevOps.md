@@ -16,11 +16,11 @@ Contamos con los siguientes GitHub Actions:
 
 # Spring Backlog y asignacion
 
-[Backlog](https://github.com/users/augusto-romero-arango/projects/4/views/8)
+[Backlog](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
 
 # Pull Request
 
-[Pull request](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador1/pull/150)
+[Pull request](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/pulls?q=is%3Apr+is%3Aclosed)
 
 
 # Flujo de trabajo y versionamiento
