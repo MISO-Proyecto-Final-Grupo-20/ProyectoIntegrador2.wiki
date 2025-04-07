@@ -4,7 +4,7 @@
 
 [Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
 
-[APK storeflow](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/blob/main/UI/apps/mobile/apk/storeflow.apk)
+[APK storeflow](https://raw.githubusercontent.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/refs/heads/main/UI/apps/mobile/apk/storeflow.apk)
 
 ## Burndown chart
 
