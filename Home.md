@@ -6,6 +6,8 @@
 
 [APK storeflow](https://raw.githubusercontent.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/refs/heads/main/UI/apps/mobile/apk/storeflow.apk)
 
+[Retrospectiva](https://uniandes-miso.slack.com/files/U05M383GJ3S/F08M36X9QJW/retrospectiva_de_sprints.pdf?origin_team=T016SMWPSQ5&origin_channel=D08A5ESL1EC)
+
 ## Burndown chart
 
 ![image](https://github.com/user-attachments/assets/97d16181-b59c-4ae3-9162-1e7724e4d368)
