@@ -10,6 +10,9 @@
 
 ![image](https://github.com/user-attachments/assets/6380b1e6-6297-4ce2-9abb-e4750bc13773)
 
+## Velocity chart
+
+![image](https://github.com/user-attachments/assets/b7c1c219-6466-40dd-bc98-90d30a1b57f3)
 
 
 
