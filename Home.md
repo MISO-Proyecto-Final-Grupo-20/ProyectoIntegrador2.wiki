@@ -8,6 +8,17 @@
 
 [Retrospectiva](https://github.com/user-attachments/files/19625208/RETROSPECTIVA.DE.SPRINTS.pdf)
 
+## Cobertura de pruebas
+
+Se pueden ver en cada Pull Request del git
+- https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/pull/19
+
+### Backend
+![image](https://github.com/user-attachments/assets/defe576f-0343-42b4-9d77-958f958e924e)
+### Frontend
+![image](https://github.com/user-attachments/assets/5d1eee5f-3cb6-413d-b08b-5cdba089c181)
+
+
 
 ## Burndown chart
 
