@@ -6,6 +6,11 @@
 
 [Burndown chart sprint 1](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5/insights/4)
 
+## Value chart
+
+![image](https://github.com/user-attachments/assets/6380b1e6-6297-4ce2-9abb-e4750bc13773)
+
+
 
 
 # Entregas semana 1
