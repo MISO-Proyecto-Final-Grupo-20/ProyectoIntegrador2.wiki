@@ -4,7 +4,14 @@
 
 [Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
 
-[Burndown chart sprint 1](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5/insights/4)
+## Burndown chart
+
+![image](https://github.com/user-attachments/assets/97d16181-b59c-4ae3-9162-1e7724e4d368)
+
+## Release burndown chart
+
+![image](https://github.com/user-attachments/assets/1cfc99cb-e7c8-44a2-b48d-357383c02fdf)
+
 
 ## Value chart
 
