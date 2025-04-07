@@ -1,3 +1,13 @@
+# Entregas semana 2
+
+[Tablero del proyecto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/3)
+
+[Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
+
+[Burndown chart sprint 1](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5/insights/4)
+
+
+
 # Entregas semana 1
 
 [Configuracion del ambiente de trabajo DevOps](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/wiki/Configuracion-del-ambiente-de-trabajo-DevOps)
