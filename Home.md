@@ -1,3 +1,30 @@
+# Entregas semana 3
+
+[Tablero del proyecto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/3)
+
+[Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
+
+## Cobertura de pruebas
+
+![image](https://github.com/user-attachments/assets/02b0b906-6d2a-4fcf-a3f9-ad6bc94b0b55)
+
+![image](https://github.com/user-attachments/assets/a990b97a-3cad-4ce7-afb7-e8ffd8fdfcd6)
+
+![image](https://github.com/user-attachments/assets/3aebbe17-525b-4712-8f73-7bb4b5040bb3)
+
+## Burndown chart
+
+![image](https://github.com/user-attachments/assets/eef7404a-c4bf-4086-8f52-9ad10964437f)
+
+## Velocity chart
+
+![image](https://github.com/user-attachments/assets/5c05db2e-4c74-412c-b9b7-f851f1f36ca1)
+
+## Value chart
+
+![image](https://github.com/user-attachments/assets/926abc7b-de2d-4d0a-affb-1165d3a31470)
+
+
 # Entregas semana 2
 
 [Tablero del proyecto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/3)
