@@ -4,7 +4,7 @@
 
 [Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
 
-[APK storeflow](https://raw.githubusercontent.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/refs/heads/main/UI/apps/mobile/apk/semana3/storeflow.apk)
+[APK storeflow](https://github.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/tree/main/UI/apps/mobile/apk/semana%203)
 
 ## Cobertura de pruebas
 
