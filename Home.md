@@ -1,6 +1,24 @@
 # Entregas semana 4
 
-[APK storeflow](https://raw.githubusercontent.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/refs/heads/main/UI/apps/mobile/apk/Storeflow.apk)
+
+[Tablero del proyecto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/3)
+
+[Backlog del producto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/5)
+
+## Cobertura de pruebas
+
+![image](https://github.com/user-attachments/assets/ab599f2d-b45b-40ce-aee0-36c9ca1e7e4d)
+
+![image](https://github.com/user-attachments/assets/bf6f1f36-ea53-45e6-9576-516976831ff1)
+
+![image](https://github.com/user-attachments/assets/4490d834-e907-42ea-8456-d8404273b32c)
+
+![image](https://github.com/user-attachments/assets/d6a765f5-3189-42e6-9549-f1db4791937a)
+
+![image](https://github.com/user-attachments/assets/f49b90e3-d21a-453c-b7d5-d863b51ae364)
+
+![image](https://github.com/user-attachments/assets/b4b13286-472c-4184-992e-cfa6b086229c)
+
 
 ## Retrospectiva
 
