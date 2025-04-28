@@ -1,3 +1,10 @@
+# Entregas semana 4
+
+## Retrospectiva
+
+![image](https://github.com/user-attachments/assets/08c020bc-2a2a-4457-b84a-f642aad31c89)
+
+
 # Entregas semana 3
 
 [Tablero del proyecto](https://github.com/orgs/MISO-Proyecto-Final-Grupo-20/projects/3)
