@@ -7,6 +7,8 @@
 
 [APK Storeflow](https://raw.githubusercontent.com/MISO-Proyecto-Final-Grupo-20/ProyectoIntegrador2/refs/heads/main/UI/apps/mobile/apk/Storeflow.apk)
 
+[Video entrega](https://uniandes.voicethread.com/myvoice/thread/30689980)
+
 ## Cobertura de pruebas
 
 ![image](https://github.com/user-attachments/assets/ab599f2d-b45b-40ce-aee0-36c9ca1e7e4d)
